@@ -9,8 +9,6 @@
  * This project will show you how to OSOYOO V3.0 robot car in Wifi AP mode(robot car as hotspot)
  */
 #include <ServoTimer2.h>
-const char* WIFI_SSID = "***";     //replace *** with your wifi ssid
-const char* WIFI_PASSWORD = "***"; //replace *** with your wifi password
 #include "SoftwareSerial.h"
 #define SOFT_RX 4    // Softserial RX port
 #define SOFT_TX 5    //Softserial TX port
@@ -559,7 +557,7 @@ void sendATCommand(String command, int timeout) {
         String ipAddress = response.substring(startIdx, endIdx);
         Serial.print("AP IP Address: ");
         Serial.println(ipAddress);
-        Serial.println("WiFi Network: OSOYOO_Espro (No Password)");
+        Serial.println("WiFi Network: OSOYOO_Robot (No Password)");
         Serial.println("Your car is ready to go!");
       }
     }
