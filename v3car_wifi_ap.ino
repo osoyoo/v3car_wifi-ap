@@ -3,14 +3,14 @@
  *| |_| |___ | |_| | |_| | |_| | |_| ( (__| |_| | | | |
  * \___/(___/ \___/ \__  |\___/ \___(_)____)___/|_|_|_|
  *                  (____/ 
- * Arduino Smart Car Tutorial Lesson 5
+ * OSOYOO V3.0 Robot Car
  * Tutorial URL https://osoyoo.com/?p=61243
  * CopyRight www.osoyoo.com
- * This project will show you how to make Osoyoo robot car in auto drive mode and avoid obstacles
+ * This project will show you how to OSOYOO V3.0 robot car in Wifi AP mode(robot car as hotspot)
  */
 #include <ServoTimer2.h>
-const char* WIFI_SSID = "TP-LINK_DAFD";     //replace *** with your wifi ssid
-const char* WIFI_PASSWORD = "wjwyrsgj4903"; //replace *** with your wifi password
+const char* WIFI_SSID = "***";     //replace *** with your wifi ssid
+const char* WIFI_PASSWORD = "***"; //replace *** with your wifi password
 #include "SoftwareSerial.h"
 #define SOFT_RX 4    // Softserial RX port
 #define SOFT_TX 5    //Softserial TX port
