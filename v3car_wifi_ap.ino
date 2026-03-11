@@ -385,8 +385,8 @@ void setup() {
 
   // Step 5: Configure Access Point (Open Network - No Password)
   // AT+CWSAP="SSID","password",channel,encryption (0=OPEN)
-  Serial.println("Configuring AP: OSOYOO_Espro (Open Network)");
-  sendATCommand("AT+CWSAP=\"OSOYOO_Espro\",\"\",5,0", 10000);
+  Serial.println("Configuring AP: OSOYOO_Robot (Open Network)");
+  sendATCommand("AT+CWSAP=\"OSOYOO_Robot\",\"\",5,0", 10000);
 
   // Step 6: Get IP address
   Serial.println("Getting IP address...");
